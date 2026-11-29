@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Moomi Media Pro</title>
+        <item>
+            <title>1.1.16</title>
+            <pubDate>Sun, 29 Nov 2026 11:53:54 +0700</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[Moomi Media Pro 1.1.16 · build 40
+
+- Khôi phục luồng phát hành cập nhật bằng khóa Sparkle cố định mới và feed v3.
+- Bản cài và source có bộ khôi phục khóa đã mã hóa bằng mật khẩu riêng; có lệnh khôi phục và kiểm tra khi đổi máy.
+- Build không tự tạo khóa thay thế. Trước khi phát hành, kiểm tra khóa Keychain khớp public key và gói sao lưu đã được kiểm tra.
+- Xác thực chữ ký gói cập nhật và nguồn appcast trước khi cài. Giữ nguyên thiết kế Album kính nhẹ, hàng nút 28px và vị trí cuộn.
+
+Các bản cũ dùng khóa trước đây cần cài thủ công bản chuyển tiếp này một lần. Sau đó các lần phát hành cùng khóa sẽ đi qua cập nhật tự động.
+Mật khẩu sao lưu do chủ ứng dụng giữ riêng, không nằm trong bản cài hoặc source. App Universal arm64+x86_64, macOS 13+. App ký ad-hoc, chưa notarize.
+]]></description>
+            <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.16/Moomi_Media_Pro_v1.1.16_build40.zip" length="11269700" type="application/octet-stream" sparkle:edSignature="VjFNOKwt2qLVZPdEuEqTI4xC4TmrFuyHLylb+jV9lPOFGe7S87SlyUcdwNAm7wpoldJ8zRNAtYSiGgt/1+JMCw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: qN0eqmZVGD8En3Bop0NujS3VWesZk43hVgcqjOyB7sbMMfD3jkMs23h6oqfjKrwPSA1E0r4j562KQrprJW6UDQ==
+length: 2114
+-->
