@@ -4,25 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Moomi Media Pro</title>
         <item>
-            <title>1.1.16</title>
-            <pubDate>Sun, 29 Nov 2026 11:53:54 +0700</pubDate>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
+            <title>1.1.17</title>
+            <pubDate>Sun, 29 Nov 2026 21:12:57 +0700</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.1.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[Moomi Media Pro 1.1.16 · build 40
-
-- Khôi phục luồng phát hành cập nhật bằng khóa Sparkle cố định mới và feed v3.
-- Bản cài và source có bộ khôi phục khóa đã mã hóa bằng mật khẩu riêng; có lệnh khôi phục và kiểm tra khi đổi máy.
-- Build không tự tạo khóa thay thế. Trước khi phát hành, kiểm tra khóa Keychain khớp public key và gói sao lưu đã được kiểm tra.
-- Xác thực chữ ký gói cập nhật và nguồn appcast trước khi cài. Giữ nguyên thiết kế Album kính nhẹ, hàng nút 28px và vị trí cuộn.
-
-Các bản cũ dùng khóa trước đây cần cài thủ công bản chuyển tiếp này một lần. Sau đó các lần phát hành cùng khóa sẽ đi qua cập nhật tự động.
-Mật khẩu sao lưu do chủ ứng dụng giữ riêng, không nằm trong bản cài hoặc source. App Universal arm64+x86_64, macOS 13+. App ký ad-hoc, chưa notarize.
-]]></description>
-            <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.16/Moomi_Media_Pro_v1.1.16_build40.zip" length="11269700" type="application/octet-stream" sparkle:edSignature="VjFNOKwt2qLVZPdEuEqTI4xC4TmrFuyHLylb+jV9lPOFGe7S87SlyUcdwNAm7wpoldJ8zRNAtYSiGgt/1+JMCw=="></enclosure>
+            <description><![CDATA[<p>Moomi Media Pro 1.1.17 · build 41</p><ul><li>Thông báo Album hiển thị số ngày thực tế từ lúc khách bắt đầu chọn ảnh hoặc bắt đầu sửa.</li><li>Kèm ngày/tháng/năm và giờ Việt Nam cụ thể. Giữ trạng thái đã đọc/chưa đọc và thao tác mở album.</li><li>Giữ khóa Sparkle v3 và bộ khôi phục mã hóa trong bản cài/source.</li></ul>]]></description>
+            <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.17/Moomi_Media_Pro_v1.1.17_build41.zip" length="11281614" type="application/octet-stream" sparkle:edSignature="7Rp9sHxCwmx2fAqRxtRh8QjYbxET5vbEp9h/ly3nfTW7uDHz9mRMtnQKXNCUEjTeXL478Yg9TOTl8V4Oi0PRCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qN0eqmZVGD8En3Bop0NujS3VWesZk43hVgcqjOyB7sbMMfD3jkMs23h6oqfjKrwPSA1E0r4j562KQrprJW6UDQ==
-length: 2114
+edSignature: lk4FRLyKPiLm4kAK7HrrV/cOi4ikjH8zHpRwvUkZZccDFAhZARcQs6UBZuGmJZH5AtMSgZSlsC6yN1KyEh2pCA==
+length: 1544
 -->
