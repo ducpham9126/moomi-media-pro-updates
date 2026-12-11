@@ -1,13 +1,19 @@
 # Moomi Media Pro
 
-Bản công khai mới nhất: **1.1.34 · build 58**, 11/12/2026.
-[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.34).
+Bản công khai mới nhất: **1.1.37 · build 61**, 11/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.37).
 
-- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.34/Moomi_Media_Pro_v1.1.34_build58.zip)
-- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.34/Moomi_Media_Pro_1.1.34_build58_FULL_SOURCE.zip)
-- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.34/SHA256SUMS.txt)
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.37/Moomi_Media_Pro_v1.1.37_build61.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.37/Moomi_Media_Pro_1.1.37_build61_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.37/SHA256SUMS.txt)
 
-## Thay đổi
+## Mới ở 1.1.37 · build 61
+
+Lucky thu gọn ô tìm kiếm và bộ lọc, bo tròn nút và cập nhật biểu tượng đồng bộ. Trạng thái voucher dùng chung một nhãn Chưa dùng, Hết hạn hoặc Đã dùng; mã chưa đủ thông tin hạn dùng được ghi Chưa rõ hạn. Bộ đếm và bộ lọc cập nhật khi mã hết hạn, kể cả hồ sơ đang ở trang khác hoặc bị ẩn.
+
+Ẩn dòng ngày hết hạn riêng, bỏ nút sửa tên và phần chọn nhiều hồ sơ để xóa hàng loạt. Giữ thao tác từng mã, đánh dấu liên hệ, sao chép, CSV, phân trang, thùng rác và Xóa hết thùng rác độc lập.
+
+## Thay đổi ở 1.1.34
 
 Khắc phục các tình huống mở Studio bị trắng hoặc chờ nội dung quá lâu. Có trạng thái mở lại rõ ràng; nội dung đang phản hồi chậm không tự tải lại làm mất biểu mẫu đang nhập.
 
