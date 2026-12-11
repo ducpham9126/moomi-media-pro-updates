@@ -7,26 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
-      <title>Moomi Media Pro 1.1.34 · build 58</title>
-      <pubDate>Fri, 11 Dec 2026 15:15:04 +0700</pubDate>
-      <sparkle:version>58</sparkle:version>
-      <sparkle:shortVersionString>1.1.34</sparkle:shortVersionString>
+      <title>Moomi Media Pro 1.1.35 · build 59</title>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>1.1.35</sparkle:shortVersionString>
+      <pubDate>Fri, 11 Dec 2026 17:43:07 +0700</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>Moomi Media Pro 1.1.34 · build 58
+      <description>Moomi Media Pro 1.1.35 · build 59
 
-• Khắc phục các tình huống mở Studio bị trắng hoặc chờ nội dung quá lâu. Có trạng thái mở lại rõ ràng; cảnh báo khi nội dung đang mở phản hồi chậm không tự tải lại và làm mất form đang nhập.
-• Bảo vệ lịch vừa lưu khỏi phản hồi danh sách cũ đến muộn. Nếu mất phản hồi khi lưu, giữ bản nháp và mã yêu cầu để thử lại an toàn; thông báo rõ lịch được lưu ở tháng/năm khác hoặc đang bị bộ lọc ẩn.
-• Hoàn thiện kiểm tra kết quả lưu, phản hồi lỗi và đồng bộ lịch; sửa lỗi lịch trống và route xoá. Máy chủ Booking được cập nhật cùng đợt, không tự khôi phục các lịch đã được người dùng xoá.
-• Sửa các trường hợp hoàn tác, sao chép, di chuyển, giải nén ZIP, xuất ảnh và dọn metadata có thể nhận nhầm tệp bị thay thế trong lúc xử lý; giữ nguyên ảnh gốc khi không xác minh được kết quả.
-• Cải thiện Booking, Album Drive và Lucky: giữ bản nháp khi phản hồi lỗi, kiểm tra quyền tài khoản và dữ liệu lưu tạm, giới hạn phản hồi mạng và bộ nhớ nén ảnh.
-• Sửa kích thước/dung lượng ảnh gửi AI, xử lý mã ảnh và chuyển hướng HTTP có thông tin xác thực. Nâng bộ cập nhật Sparkle lên 2.10.1 và xác minh chữ ký nguồn cập nhật.
+• Moomi Lucky dùng danh sách gọn: tên khách, liên hệ, phần quà và mã voucher tách rõ; thanh tìm kiếm, bộ lọc và CSV thu gọn theo Album Drive.
+• Hiển thị hạn dùng và nhãn Còn hạn, Sắp hết hạn, Hết hạn cạnh trạng thái sử dụng/liên hệ. Dữ liệu chưa có hạn xác thực được ghi rõ, không tự suy ngày hết hạn cho voucher cũ.
+• Bổ sung email nhắc nhẹ trước 2 ngày theo cài đặt trên web/app; kiểm tra lại trạng thái trước khi gửi, tránh nhắc voucher đã dùng, hết hạn hoặc nằm trong thùng rác và chống gửi lặp.
+• Giữ các thao tác sửa tên, đánh dấu, chọn nhiều, CSV, phân trang và quyền truy cập. Tương thích nguồn cập nhật cho các bản cũ, gồm 1.1.31.
 
-Universal cho Apple Silicon và Intel, macOS 13 trở lên. Giữ khóa và feed Sparkle v3 hiện có. Kèm mã nguồn đầy đủ và SHA256SUMS.txt; mã nguồn công khai loại cấu hình runtime riêng, dữ liệu khách và khóa ký dạng rõ. App ký ad-hoc, chưa Developer ID/notarize.
+Universal cho Apple Silicon và Intel, macOS 13 trở lên. Giữ khóa và feed Sparkle v3 hiện có. Kèm mã nguồn đầy đủ và SHA256SUMS.txt. App ký ad-hoc, chưa Developer ID/notarize.
 </description>
-      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.34/Moomi_Media_Pro_v1.1.34_build58.zip" length="12136098" type="application/octet-stream" sparkle:version="58" sparkle:shortVersionString="1.1.34" sparkle:edSignature="I7yQx5SPEzEQ2Mx2cbLC3uxrtyAUPNz8/3FTDCQLjcqolPIDlwQ7lR/O3yzP86nfhMVXFgS3Mq9z8m1K54IHAA=="></enclosure>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.35/Moomi_Media_Pro_v1.1.35_build59.zip" length="12140712" type="application/octet-stream" sparkle:version="59" sparkle:shortVersionString="1.1.35" sparkle:edSignature="gRJnCJvKNUgcgrUG5PPZNEXxyLUHtwfnQFP8oZUcnwA4pX7gKcBis6ilPCdl2K3wGQcLlQzhi0p/p0DAPn5ODQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TCAWBkEsp8ZLqwRTCJyDAAcgET50GH5DXEibBoRKYJjGTGtILVIm+laolY4dsD7ifIIq5lt4xj9QQAoaw59tDw==
-length: 3153
+edSignature: EJIzDdhlbG7PlcQo3hasT962B2mr0lqkgqvvX81PAhKkwwwLUbdJmT43M5ujjW+lwZXh5VETPSy0dub/FDG3AA==
+length: 2395
 -->
