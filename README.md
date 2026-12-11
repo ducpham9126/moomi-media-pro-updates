@@ -1,17 +1,19 @@
 # Moomi Media Pro
 
-Bản mới nhất: **1.1.31 · build 55**, 05/12/2026.
-[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.31).
+Bản công khai mới nhất: **1.1.34 · build 58**, 11/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.34).
 
-- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.31/Moomi_Media_Pro_v1.1.31_build55.zip)
-- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.31/Moomi_Media_Pro_1.1.31_build55_FULL_SOURCE.zip)
-- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.31/SHA256SUMS.txt)
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.34/Moomi_Media_Pro_v1.1.34_build58.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.34/Moomi_Media_Pro_1.1.34_build58_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.34/SHA256SUMS.txt)
 
 ## Thay đổi
 
-Sửa cuộn vượt mép trong vùng nội dung và hộp thoại của Lucky/Album Drive. Tài liệu mật dùng khung cuộn AppKit có giới hạn ở đầu/cuối. Bỏ viền và lớp bo góc HTML chồng nhau; ba mục dùng một khung nền đặc, viền rõ. Nội dung vẫn cuộn bình thường.
+Khắc phục các tình huống mở Studio bị trắng hoặc chờ nội dung quá lâu. Có trạng thái mở lại rõ ràng; nội dung đang phản hồi chậm không tự tải lại làm mất biểu mẫu đang nhập.
 
-Bao gồm giao diện Booking mới nhất: menu trên có tìm kiếm, menu dưới gọn, nút Thêm lịch và đường khoét đã duyệt; dropdown, bảng chọn ngày/giờ và thông báo kiểm tra được đồng bộ. Giữ cấu hình gói chụp, sản phẩm in hiện hành. Không kèm thử nghiệm hợp đồng.
+Bảo vệ lịch vừa lưu khỏi phản hồi danh sách cũ đến muộn. Nếu mất phản hồi khi lưu, giữ bản nháp và mã yêu cầu để thử lại an toàn; thông báo rõ lịch ở tháng/năm khác hoặc đang bị bộ lọc ẩn. Máy chủ Booking được cập nhật cùng đợt để kiểm tra kết quả lưu, xoá và đồng bộ; không tự khôi phục lịch người dùng đã xoá hay tự đẩy các lịch cũ chưa xác minh lên Google.
+
+Củng cố sao chép, di chuyển, hoàn tác, giải nén ZIP, xuất ảnh và dọn metadata; giữ ảnh gốc khi không xác minh được kết quả. Bổ sung kiểm tra quyền tài khoản, dữ liệu lưu tạm, phản hồi mạng và ảnh gửi AI. Nâng Sparkle lên 2.10.1, giữ khóa ký và nguồn cập nhật v3 hiện có.
 
 Giữ các chức năng Album Drive, Moomi Lucky, Tài liệu mật và công cụ xử lý ảnh/file. Bản Universal cho Apple Silicon và Intel, macOS 13 trở lên.
 
@@ -23,8 +25,8 @@ Bản cài và source chứa bộ khôi phục khóa đã mã hóa. Mật khẩu
 
 ## Source và kiểm tra
 
-Gói source gồm 58 tệp Swift, tài nguyên native, kiểm thử và công cụ build/phát hành Sparkle 2.9.3. Không có dữ liệu khách, phiên đăng nhập, cấu hình Google runtime riêng hoặc khóa ký dạng rõ. Bốn mặc định gateway dùng biến môi trường rỗng như các bản source trước. Xem README trong gói source để build và khôi phục.
+Gói source gồm 63 tệp Swift, tài nguyên native, kiểm thử và công cụ build/phát hành với Sparkle 2.10.1. Bốn gateway AI dùng biến môi trường với mặc định công khai để trống. Gói công khai loại cấu hình Google runtime riêng, dữ liệu khách, phiên đăng nhập, khóa ký dạng rõ, backend triển khai và báo cáo QA nội bộ; giữ bộ khôi phục khóa đã mã hóa. Xem README trong gói source để build và khôi phục.
 
-Bản 1.1.31 đã qua 116 kiểm tra CSS thật và khung cuộn native, ở 390/944/1512 px và sáng/tối. Lucky và Album được kiểm tra tới cuối danh sách thật. Tài liệu dùng 200 dòng thử vì nguồn Google ở tài khoản kiểm tra hiện báo HTTP 400. Gói Universal và chữ ký cập nhật được xác minh; không thay đổi dữ liệu khách.
+Bản 1.1.34 đã qua 36 kiểm tra khởi động/lifecycle có mục tiêu, 3.089 kiểm tra native tích hợp và 1.243 kiểm tra frontend. Máy chủ Booking có 294 kiểm tra của nhóm sửa và 30 kiểm tra peer độc lập; các nhóm được báo cáo riêng, không cộng thành số tình huống duy nhất. Đã quan sát mở Booking, Lucky, Album Drive, nén ảnh và giữ biểu mẫu chưa lưu trên ứng dụng thật; gói Universal cùng chữ ký feed/gói tải đã được xác minh. Các fixture dùng dữ liệu giả không thay thế kiểm thử mọi nhánh trên Google/MySQL thật; không khẳng định ứng dụng hết mọi lỗi hay đã rà soát thủ công toàn bộ mã thư viện bên thứ ba.
 
 App hiện ký ad-hoc, chưa Developer ID/notarize. Khóa Sparkle xác thực cập nhật, không thay thế Apple Developer ID.
