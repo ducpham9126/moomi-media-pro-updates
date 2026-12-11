@@ -7,25 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
-      <title>Moomi Media Pro 1.1.36 · build 60</title>
-      <sparkle:version>60</sparkle:version>
-      <sparkle:shortVersionString>1.1.36</sparkle:shortVersionString>
-      <pubDate>Fri, 11 Dec 2026 18:32:36 +0700</pubDate>
+      <title>Moomi Media Pro 1.1.37 · build 61</title>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.1.37</sparkle:shortVersionString>
+      <pubDate>Fri, 11 Dec 2026 21:31:03 +0700</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>Moomi Media Pro 1.1.36 · build 60
+      <description>Moomi Media Pro 1.1.37 · build 61
 
-• Lịch nội bộ: trạng thái kiểm tra, đồng bộ và dữ liệu lưu sẵn nằm gọn dưới tiêu đề cùng tháng và số lịch, giống Album Drive. Trạng thái thường không đẩy danh sách xuống.
-• Giữ thông báo lỗi, quyền kết nối và lỗi lưu đầy đủ để người dùng biết cách xử lý.
-• Lucky: thu gọn phản hồi thao tác, phân biệt thông tin với lỗi và giữ phản hồi lỗi dễ đọc khi đang mở biểu mẫu.
-• Album Drive: không còn hiện “đang lấy danh sách” sau khi lần tải đầu thất bại; thử lại khôi phục đúng trạng thái.
-• Giữ dữ liệu lịch, voucher, album, cài đặt nhắc hạn và thao tác xử lý tệp hiện có.
+• Lucky: thu gọn ô tìm kiếm và bộ lọc, bo tròn các nút và cập nhật biểu tượng đồng bộ.
+• Voucher hiển thị rõ Chưa dùng, Hết hạn hoặc Đã dùng. Mã chưa đủ thông tin hạn dùng được ghi Chưa rõ hạn.
+• Ẩn dòng ngày hết hạn riêng; bỏ nút sửa tên và phần chọn nhiều hồ sơ để xóa hàng loạt.
+• Trạng thái và bộ đếm cập nhật khi mã hết hạn, kể cả hồ sơ ở trang khác hoặc đang bị bộ lọc ẩn.
 
-Universal cho Apple Silicon và Intel, macOS 13 trở lên. Giữ khóa và feed Sparkle v3 hiện có; tương thích cập nhật từ bản cũ, gồm 1.1.31. Kèm FULL_SOURCE và SHA256SUMS.txt. App ký ad-hoc, chưa Developer ID/notarize.
+Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chưa Developer ID/notarize.
 </description>
-      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.36/Moomi_Media_Pro_v1.1.36_build60.zip" length="12142543" type="application/octet-stream" sparkle:version="60" sparkle:shortVersionString="1.1.36" sparkle:edSignature="ZHmOnP+EivRTGmfbVwM+Ef2pk8V57LHRfzu1ZSqegIJYR7nM4uiDwYgBaEMjw+YqPAoWbEP7sHuJKoLURpMrCg=="></enclosure>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.37/Moomi_Media_Pro_v1.1.37_build61.zip" length="12142803" type="application/octet-stream" sparkle:version="61" sparkle:shortVersionString="1.1.37" sparkle:edSignature="VTIN7dTT0caH3CiGjkErt1wGuxxHFCU05kSBDW7a/4kK6dd7bhhUSogDZT9+ELNSicdnZDVLrkif05xAO427Cg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EcDWFap8zuxFNZJQ6mW23ajnxZdyPyMHUdJ4AGJwXJ0PTGfb18MV7yqZtGqxMsauI7KqarqfsQmi9f/RWmXDCQ==
-length: 2388
+edSignature: GzsODztprLCSlSnExb+B1r1WpSPBOXoQQWxdpi65b2cV+sP++NkQ6mUyhVDGGsQ5wq1lnMWUyXuBYMx8EeasBw==
+length: 2002
 -->
