@@ -1,13 +1,22 @@
 # Moomi Media Pro
 
-Bản công khai mới nhất: **1.1.37 · build 61**, 11/12/2026.
-[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.37).
+Bản công khai mới nhất: **1.1.40 · build 64**, 12/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.40).
 
-- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.37/Moomi_Media_Pro_v1.1.37_build61.zip)
-- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.37/Moomi_Media_Pro_1.1.37_build61_FULL_SOURCE.zip)
-- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.37/SHA256SUMS.txt)
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.40/Moomi_Media_Pro_v1.1.40_build64.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.40/Moomi_Media_Pro_1.1.40_build64_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.40/SHA256SUMS.txt)
 
-## Mới ở 1.1.37 · build 61
+## Mới ở 1.1.40 · build 64
+
+- Đầu thẻ Lucky nằm trên một dòng gồm tên khách, ngày quay và số lượt. Tên dài hiển thị dấu ba chấm và vẫn xem được tên đầy đủ.
+- Nội dung liên hệ, phần quà và mã voucher được trình bày ngắn gọn; mã voucher vẫn hiển thị đủ.
+- Bỏ các nút sao chép trên thẻ. Giữ trạng thái voucher, đánh dấu liên hệ, thùng rác, quyền thao tác, tìm kiếm, bộ lọc, phân trang và CSV.
+- Lưới Lucky và Album Drive giữ nguyên bản 1.1.39; toàn bộ 63 tệp Swift và Album Drive không đổi trong bản 1.1.40.
+
+## Lịch sử 1.1.37 · build 61
+
+Nội dung dưới đây mô tả bản 1.1.37 khi phát hành. Các nút sao chép trên thẻ Lucky đã được bỏ ở bản 1.1.40.
 
 Lucky thu gọn ô tìm kiếm và bộ lọc, bo tròn nút và cập nhật biểu tượng đồng bộ. Trạng thái voucher dùng chung một nhãn Chưa dùng, Hết hạn hoặc Đã dùng; mã chưa đủ thông tin hạn dùng được ghi Chưa rõ hạn. Bộ đếm và bộ lọc cập nhật khi mã hết hạn, kể cả hồ sơ đang ở trang khác hoặc bị ẩn.
 
@@ -30,6 +39,8 @@ Bản từ 1.1.16 nhận bản mới qua nút cập nhật trong app, dùng feed
 Bản cài và source chứa bộ khôi phục khóa đã mã hóa. Mật khẩu do chủ ứng dụng giữ riêng, không nằm trong app/source/GitHub. Trên máy mới dùng `Khoi phuc khoa ky.command`, rồi `Kiem tra khoa ky.command`. Nếu chỉ còn bản cài, bộ khôi phục nằm ở `Contents/Resources/ReleaseRecovery`. Xem [Hướng dẫn khôi phục](docs/KEY_RECOVERY_VI.md).
 
 ## Source và kiểm tra
+
+Bản 1.1.40 đã qua audit archive **921 kiểm tra tệp/hash/quyền/cấu trúc, 0 lỗi**. Source công khai giải nén riêng chạy **Lucky 312/312**, **Album 143/143**, policy gói **69/69** và guard feed cũ **32/32** với phụ thuộc đã khóa, cài từ cache bằng `npm ci --offline`. Các nhóm có phạm vi riêng; kết quả chạy lại không cộng vào tổng thành tình huống mới.
 
 Gói source gồm 63 tệp Swift, tài nguyên native, kiểm thử và công cụ build/phát hành với Sparkle 2.10.1. Bốn gateway AI dùng biến môi trường với mặc định công khai để trống. Gói công khai loại cấu hình Google runtime riêng, dữ liệu khách, phiên đăng nhập, khóa ký dạng rõ, backend triển khai và báo cáo QA nội bộ; giữ bộ khôi phục khóa đã mã hóa. Xem README trong gói source để build và khôi phục.
 
