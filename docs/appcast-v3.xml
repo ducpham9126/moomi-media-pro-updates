@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.39 · build 63</title>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>1.1.39</sparkle:shortVersionString>
+      <pubDate>Sat, 12 Dec 2026 14:44:01 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.39 · build 63
+
+• Lucky và Album Drive giữ hai cột thẻ ở kích thước cửa sổ mặc định; tự tăng số cột khi mở rộng và chuyển một cột khi hẹp.
+• Thẻ Lucky có đầu thẻ gọn, tên khách nổi bật, nội dung chia cấp chữ rõ ràng và mã thưởng dễ nhận biết. Các nút nằm riêng ở đáy từng thẻ.
+• Giữ đầy đủ nút Album và cho xuống dòng khi cần; tên dài, email và mã thưởng không tràn khỏi khung.
+• Giữ các trạng thái voucher, bộ lọc, đồng bộ và quyền thao tác hiện hành.
+
+Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chưa Developer ID/notarize.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.39/Moomi_Media_Pro_v1.1.39_build63.zip" length="12143508" type="application/octet-stream" sparkle:version="63" sparkle:shortVersionString="1.1.39" sparkle:edSignature="iO/kFpdnoH2KVbbew5KAJWL7PZtdONkKp+qaWGjsQblqsr/V0Ili3gdwXoeDwN/qhbMIskdN234ojBqwYf6yAg=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.38 · build 62</title>
       <sparkle:version>62</sparkle:version>
       <sparkle:shortVersionString>1.1.38</sparkle:shortVersionString>
@@ -42,6 +59,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UsEAuPXogOpVp1Up5U80cw/1HG28rPUtfzsMQ4BX41wvmXxaZhaTOk9Zd2MGJzd3PLApVIP2UcyjHVQqOv8IDg==
-length: 3497
+edSignature: I1gMe3nBDVnC4oBlDyiXtvF6OE1oaVxxQtGTFIJ4+aHJrSAzBEcbhRX7wDCKVMTrNlu78r4DMDhPsUZphHfaDg==
+length: 4949
 -->
