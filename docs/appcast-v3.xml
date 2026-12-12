@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.38 · build 62</title>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>1.1.38</sparkle:shortVersionString>
+      <pubDate>Sat, 12 Dec 2026 10:22:13 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.38 · build 62
+
+• Moomi Lucky: mỗi hồ sơ trình bày thành đoạn văn dễ đọc, gồm tên khách, email, số điện thoại, lượt quay, ngày quay, phần quà và mã thưởng.
+• Các nút sử dụng, liên hệ, sao chép mã và thùng rác nằm riêng ở đáy mỗi thẻ; tự xuống dòng khi cửa sổ hẹp hoặc có nhiều voucher.
+• Hồ sơ thiếu mã hiển thị rõ và không cho sao chép mã rỗng. Nội dung dài tự xuống dòng, hỗ trợ giao diện sáng và tối.
+• Giữ bộ lọc Chưa dùng, Đã dùng, Hết hạn, Chưa rõ hạn và các quyền thao tác hiện hành.
+
+Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chưa Developer ID/notarize.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.38/Moomi_Media_Pro_v1.1.38_build62.zip" length="12143379" type="application/octet-stream" sparkle:version="62" sparkle:shortVersionString="1.1.38" sparkle:edSignature="1AnSAZ6UWOqP3kb09xH0RhrpIXhjzkDpmKjXrcOpJs7ZoEiquhxwYLLGhO5lu1hK/3t3WdHjaeYRTcCZFJbfCQ=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.37 · build 61</title>
       <sparkle:version>61</sparkle:version>
       <sparkle:shortVersionString>1.1.37</sparkle:shortVersionString>
@@ -25,6 +42,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GzsODztprLCSlSnExb+B1r1WpSPBOXoQQWxdpi65b2cV+sP++NkQ6mUyhVDGGsQ5wq1lnMWUyXuBYMx8EeasBw==
-length: 2002
+edSignature: UsEAuPXogOpVp1Up5U80cw/1HG28rPUtfzsMQ4BX41wvmXxaZhaTOk9Zd2MGJzd3PLApVIP2UcyjHVQqOv8IDg==
+length: 3497
 -->
