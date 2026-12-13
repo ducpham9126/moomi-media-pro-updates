@@ -1,13 +1,24 @@
 # Moomi Media Pro
 
-Bản công khai mới nhất: **1.1.40 · build 64**, 12/12/2026.
-[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.40).
+Bản công khai mới nhất: **1.1.41 · build 65**, 13/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.41).
 
-- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.40/Moomi_Media_Pro_v1.1.40_build64.zip)
-- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.40/Moomi_Media_Pro_1.1.40_build64_FULL_SOURCE.zip)
-- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.40/SHA256SUMS.txt)
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.41/Moomi_Media_Pro_v1.1.41_build65.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.41/Moomi_Media_Pro_1.1.41_build65_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.41/SHA256SUMS.txt)
 
-## Mới ở 1.1.40 · build 64
+## Mới ở 1.1.41 · build 65
+
+- Khách chưa trúng vẫn có trạng thái Chưa liên hệ hoặc Đã liên hệ. Nhãn Chưa trúng thưởng nằm ở vị trí trạng thái voucher trong hàng nút, không lặp lại trong nội dung.
+- Đầu thẻ và hàng nút Lucky giữ một dòng. Tên dài vẫn xem được đầy đủ; hồ sơ nhiều voucher có ô chọn mã để thao tác đúng quà và giữ đủ mã trong nội dung.
+- Album Drive bỏ nhãn Đang đồng bộ Drive phía trên thẻ. Biểu tượng đồng bộ ở hàng nút đổi màu và quay trong khi đang gửi yêu cầu hoặc chờ Drive; trạng thái được đọc lại có giới hạn khi workspace đang hoạt động, giữ trang, từ khóa, vị trí cuộn và bản nháp.
+- Tài khoản chỉ xem vẫn thấy chỉ báo đồng bộ thụ động, không có thêm quyền ghi. Giữ chẩn đoán lỗi Drive và thao tác thử lại.
+- Toàn bộ 63 tệp Swift giữ nguyên bản 1.1.40. Thay đổi runtime nằm trong JS/CSS của Lucky và Album; khóa ký Sparkle và nguồn cập nhật v3 giữ nguyên.
+
+## Lịch sử 1.1.40 · build 64
+
+Nội dung dưới đây mô tả bản 1.1.40 khi phát hành. Ở bản 1.1.41, Lucky bổ sung liên hệ cho khách chưa trúng và Album thay cách hiển thị đồng bộ như mô tả phía trên.
+
 
 - Đầu thẻ Lucky nằm trên một dòng gồm tên khách, ngày quay và số lượt. Tên dài hiển thị dấu ba chấm và vẫn xem được tên đầy đủ.
 - Nội dung liên hệ, phần quà và mã voucher được trình bày ngắn gọn; mã voucher vẫn hiển thị đủ.
@@ -39,6 +50,8 @@ Bản từ 1.1.16 nhận bản mới qua nút cập nhật trong app, dùng feed
 Bản cài và source chứa bộ khôi phục khóa đã mã hóa. Mật khẩu do chủ ứng dụng giữ riêng, không nằm trong app/source/GitHub. Trên máy mới dùng `Khoi phuc khoa ky.command`, rồi `Kiem tra khoa ky.command`. Nếu chỉ còn bản cài, bộ khôi phục nằm ở `Contents/Resources/ReleaseRecovery`. Xem [Hướng dẫn khôi phục](docs/KEY_RECOVERY_VI.md).
 
 ## Source và kiểm tra
+
+Bản 1.1.41 đã qua audit archive **927 kiểm tra tệp/hash/quyền/cấu trúc, 0 lỗi**. Source công khai giải nén riêng chạy offline **Lucky 347/347**, **Album 163/163**; **185/195 tệp Tests** giữ nguyên, loại đúng chín helper vận hành riêng và một harness updater cũ. Các tổng đã bao gồm 35 kiểm tra peer Lucky và 20 kiểm tra Album sync. Policy gói **69/69** và guard feed cũ **32/32** cũng đạt với phạm vi riêng. Các lần chạy lại không cộng thành tình huống mới.
 
 Bản 1.1.40 đã qua audit archive **921 kiểm tra tệp/hash/quyền/cấu trúc, 0 lỗi**. Source công khai giải nén riêng chạy **Lucky 312/312**, **Album 143/143**, policy gói **69/69** và guard feed cũ **32/32** với phụ thuộc đã khóa, cài từ cache bằng `npm ci --offline`. Các nhóm có phạm vi riêng; kết quả chạy lại không cộng vào tổng thành tình huống mới.
 
