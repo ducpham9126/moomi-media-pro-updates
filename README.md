@@ -1,11 +1,25 @@
 # Moomi Media Pro
 
-Phiên bản **1.1.42 · build 66**, 13/12/2026.
-[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.42).
+Phiên bản **1.1.43 · build 67**, 13/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.43).
 
-- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.42/Moomi_Media_Pro_v1.1.42_build66.zip)
-- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.42/Moomi_Media_Pro_1.1.42_build66_FULL_SOURCE.zip)
-- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.42/SHA256SUMS.txt)
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.43/Moomi_Media_Pro_v1.1.43_build67.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.43/Moomi_Media_Pro_1.1.43_build67_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.43/SHA256SUMS.txt)
+
+## Mới ở 1.1.43 · build 67
+
+- Giữ đúng tên khách hàng và nhân sự như Nan, Nguyễn Nan và tên có dấu gạch nối khi hiển thị hoặc lưu trong Lịch nội bộ; không xóa nhầm văn bản hợp lệ.
+- Giữ nguyên giao diện, bảng chọn tháng/ngày/giờ, nhập PDF, dữ liệu lịch và quyền truy cập. Lucky, Album và 63 tệp Swift giữ nguyên bản 1.1.42.
+- Gói source giải nén riêng chạy offline đạt **656/656 kiểm tra trong chín bộ Booking**. Đây là chạy lại các ca mô phỏng hiện có, không cộng thành tình huống mới và không thay thế thao tác lưu thật trên hệ thống.
+
+SHA-256 của ba tệp phát hành ở trên:
+
+```text
+9afdd3f3e51eede13c35930c24a93052eaa8d9e7df31bf90ff21c7ffb2deacb9  Moomi_Media_Pro_v1.1.43_build67.zip
+80c5ce0fcc268710f0099085ff29c8ecca24a65e2f529cd491ac0f49fa422dfc  Moomi_Media_Pro_1.1.43_build67_FULL_SOURCE.zip
+9a348901e14ee205e687224f23d3545dbc959ab66cbf300a2f9344c2dd0ae556  SHA256SUMS.txt
+```
 
 ## Mới ở 1.1.42 · build 66
 
