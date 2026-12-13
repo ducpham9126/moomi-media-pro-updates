@@ -7,6 +7,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.43 · build 67</title>
+      <sparkle:version>67</sparkle:version>
+      <sparkle:shortVersionString>1.1.43</sparkle:shortVersionString>
+      <pubDate>Sun, 13 Dec 2026 12:46:04 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.43 · build 67
+
+Giữ đúng tên khách hàng và nhân sự như Nan, Nguyễn Nan và tên có dấu gạch nối khi hiển thị hoặc lưu trong Lịch nội bộ. Văn bản hợp lệ không còn bị xóa nhầm.
+
+Giữ nguyên giao diện, bảng chọn tháng/ngày/giờ, nhập PDF, dữ liệu lịch và quyền truy cập. Lucky, Album và 63 tệp Swift giữ nguyên bản 1.1.42.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.43/Moomi_Media_Pro_v1.1.43_build67.zip" length="12144712" type="application/octet-stream" sparkle:version="67" sparkle:shortVersionString="1.1.43" sparkle:edSignature="/4PdGLWwDSoHGcd6d69Divl///oBSn7LjGqNj2Ns6XQ4WSw5QH4HXaVQUvGA3ZIrYbo6AYPPdPEMNHxgwPDfCQ=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.42 · build 66</title>
       <sparkle:version>66</sparkle:version>
       <sparkle:shortVersionString>1.1.42</sparkle:shortVersionString>
@@ -108,6 +122,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mEciRxKTEFaxy9ZZ9R9oz9uDfdsQWpYV91hgImBCfhTkGgctOO4p6lCMDPR2CQVBbQwX9Ku2GJkoViiBWznbDw==
-length: 8984
+edSignature: r/hhjoqhC/ANx1T3+5/PHaYSzmYsPyUbhhKZf9EQ/kFbr+14cPgGWzB2pKoAbiCaGVBvNHvw2YLX6XsSxT3jBw==
+length: 10131
 -->
