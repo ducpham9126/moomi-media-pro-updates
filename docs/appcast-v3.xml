@@ -7,6 +7,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.42 · build 66</title>
+      <sparkle:version>66</sparkle:version>
+      <sparkle:shortVersionString>1.1.42</sparkle:shortVersionString>
+      <pubDate>Sun, 13 Dec 2026 07:42:32 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.42 · build 66
+
+• Sửa bảng chọn tháng: nền và nội dung hiển thị cùng một khung, tránh khung trắng hoặc nội dung bị tách khi mở.
+• Cải thiện bảng chọn ngày và giờ ở cửa sổ nhỏ, kiểm tra thao tác đóng/mở và đổi năm trên web và app.
+• Giữ bố cục thẻ Lucky, trạng thái liên hệ và nút đồng bộ Album của bản 1.1.41.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.42/Moomi_Media_Pro_v1.1.42_build66.zip" length="12145121" type="application/octet-stream" sparkle:version="66" sparkle:shortVersionString="1.1.42" sparkle:edSignature="Xh8aAf7LoVk9ZzLmEeP+oyaF07Nv3tKl4SChwqNlvBhaXQa7bVSDXkcDEry36d/tyN/92uCn/E0KE6tVyOgECw=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.41 · build 65</title>
       <sparkle:version>65</sparkle:version>
       <sparkle:shortVersionString>1.1.41</sparkle:shortVersionString>
@@ -94,6 +108,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HwcFYJu5Cgavn7EdeXb/xQF6stwc80x+vEMc0X1Kee6PuHeNKpHf3dRAt2ugOTWn8ge2C8mzjwM7GaJwVv00Dg==
-length: 7831
+edSignature: mEciRxKTEFaxy9ZZ9R9oz9uDfdsQWpYV91hgImBCfhTkGgctOO4p6lCMDPR2CQVBbQwX9Ku2GJkoViiBWznbDw==
+length: 8984
 -->
