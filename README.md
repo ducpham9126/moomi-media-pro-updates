@@ -1,5 +1,23 @@
 # Moomi Media Pro
 
+Phiên bản **1.1.42 · build 66**, 13/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.42).
+
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.42/Moomi_Media_Pro_v1.1.42_build66.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.42/Moomi_Media_Pro_1.1.42_build66_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.42/SHA256SUMS.txt)
+
+## Mới ở 1.1.42 · build 66
+
+- Sửa bảng chọn tháng của Lịch nội bộ: nền, viền và nội dung nằm trong cùng một khung, tránh khung trắng hoặc phần ngày/tháng bị tách khi mở.
+- Bảng chọn tháng, ngày chụp, hạn trả ảnh và giờ chụp tự giới hạn theo vùng hiển thị; nội dung có thể cuộn khi cửa sổ thấp. Giữ thao tác chuyển năm, chọn ngày/giờ, đóng bằng Escape hoặc bấm ngoài và bản nháp đang nhập.
+- Phần lịch trên web dùng cùng cách trình bày bảng chọn. Bố cục Lucky và cách thể hiện đồng bộ Album của bản 1.1.41 được giữ.
+- Bộ Booking chạy offline đạt **528/528 kiểm tra trong tám bộ**, gồm 74 kiểm tra luồng dùng tài nguyên thực, 55 kiểm tra peer về hành vi/vùng hiển thị và 399 kiểm tra hồi quy. Dùng dữ liệu giả, không ghi dữ liệu khách; đây không phải 528 thao tác trên hệ thống sản xuất.
+
+## Lịch sử phát hành 1.1.41
+
+Nội dung dưới đây ghi nhận đợt 1.1.41 khi phát hành; các trạng thái “mới nhất” và kiểm tra cập nhật trong phần lịch sử thuộc thời điểm đó.
+
 Bản công khai mới nhất: **1.1.41 · build 65**, 13/12/2026.
 [GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.41).
 
