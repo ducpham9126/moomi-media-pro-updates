@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.44 · build 69</title>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>1.1.44</sparkle:shortVersionString>
+      <pubDate>Mon, 14 Dec 2026 13:25:05 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.44 · build 69
+
+Xoá thông tin có giao diện đồng bộ với Lọc danh sách.
+Kéo thả file, thư mục hoặc nhiều mục từ Finder.
+Giữ nguyên tên file, không thêm hậu tố và không tạo thư mục có mã ngẫu nhiên.
+Không chọn nơi lưu: lưu đè ảnh gốc sau khi xác minh dữ liệu.
+Có thể tích tạo thư mục DaXoaThongTin trong nguồn hoặc chọn nơi lưu riêng.
+Giữ nguyên dữ liệu ảnh, hướng hiển thị và màu sắc khi xoá metadata.
+Ghi rõ nhóm thông tin đã xoá trên từng ảnh, ảnh không cần xoá và lỗi xử lý.
+Có thể xuất báo cáo kết quả CSV sau khi xử lý.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.44/Moomi_Media_Pro_v1.1.44_build69.zip" length="12292964" type="application/octet-stream" sparkle:version="69" sparkle:shortVersionString="1.1.44" sparkle:edSignature="BZsvYv59e/b5Vi4xLbjeSLKEt1Wm3JrpWX8I3rIAujReYtQyikFiHXqmR6CMH9cf08Yh0Xs1oUETHrp3NJx0Ag=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.43 · build 67</title>
       <sparkle:version>67</sparkle:version>
       <sparkle:shortVersionString>1.1.43</sparkle:shortVersionString>
@@ -122,6 +141,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: r/hhjoqhC/ANx1T3+5/PHaYSzmYsPyUbhhKZf9EQ/kFbr+14cPgGWzB2pKoAbiCaGVBvNHvw2YLX6XsSxT3jBw==
-length: 10131
+edSignature: riemKo5qwBSf+FdjpUIurpHlPGuXt9KQw/AGvjZiSToLGMpyH80iitZEJH5IfcqHyNpR32APT/CYsZao/FBNBA==
+length: 11545
 -->
