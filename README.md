@@ -1,5 +1,25 @@
 # Moomi Media Pro
 
+Phiên bản **1.1.44 · build 69**, 14/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.44).
+
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.44/Moomi_Media_Pro_v1.1.44_build69.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.44/Moomi_Media_Pro_1.1.44_build69_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.44/SHA256SUMS.txt)
+
+## Mới ở 1.1.44 · build 69
+
+- Thiết kế lại Xoá thông tin đồng bộ với Lọc danh sách, hỗ trợ kéo thả ảnh hoặc thư mục nguồn và thư mục lưu.
+- Giữ nguyên tên file ảnh và thư mục con; bỏ hậu tố “- sạch” và thư mục kết quả có mã ngẫu nhiên.
+- Không chọn nơi lưu thì mặc định **lưu đè file gốc**. Có thể tích tạo thư mục **DaXoaThongTin** trong nguồn hoặc chọn nơi lưu riêng.
+- Mỗi ảnh hiển thị đầy đủ các nhóm thông tin thực tế đã xoá. Ảnh không cần xoá và ảnh gặp lỗi có trạng thái riêng; thử lại cập nhật đúng bản ghi của ảnh đó.
+- Có thể xuất báo cáo CSV gồm nguồn, kết quả, cách lưu, nhóm thông tin đã xoá, dung lượng, thời điểm và lỗi. Báo cáo chỉ được lưu khi bạn chọn xuất.
+- Công cụ xử lý JPEG/PNG, giữ nguyên hình ảnh và màu sắc. Tên đích bị trùng được báo rõ, không tự đổi tên ảnh hoặc ghi đè một bản sao có sẵn.
+
+## Lịch sử 1.1.43 · build 67
+
+Nội dung dưới đây mô tả bản 1.1.43 khi phát hành; phiên bản hiện tại là 1.1.44/build 69.
+
 Phiên bản **1.1.43 · build 67**, 13/12/2026.
 [GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.43).
 
@@ -87,7 +107,7 @@ Bản 1.1.41 đã qua audit archive **927 kiểm tra tệp/hash/quyền/cấu tr
 
 Bản 1.1.40 đã qua audit archive **921 kiểm tra tệp/hash/quyền/cấu trúc, 0 lỗi**. Source công khai giải nén riêng chạy **Lucky 312/312**, **Album 143/143**, policy gói **69/69** và guard feed cũ **32/32** với phụ thuộc đã khóa, cài từ cache bằng `npm ci --offline`. Các nhóm có phạm vi riêng; kết quả chạy lại không cộng vào tổng thành tình huống mới.
 
-Gói source gồm 63 tệp Swift, tài nguyên native, kiểm thử và công cụ build/phát hành với Sparkle 2.10.1. Bốn gateway AI dùng biến môi trường với mặc định công khai để trống. Gói công khai loại cấu hình Google runtime riêng, dữ liệu khách, phiên đăng nhập, khóa ký dạng rõ, backend triển khai và báo cáo QA nội bộ; giữ bộ khôi phục khóa đã mã hóa. Xem README trong gói source để build và khôi phục.
+Gói source hiện tại gồm 65 tệp Swift, tài nguyên native, kiểm thử và công cụ build/phát hành với Sparkle 2.10.1. Bốn gateway AI dùng biến môi trường với mặc định công khai để trống. Gói công khai loại cấu hình Google runtime riêng, dữ liệu khách, phiên đăng nhập, khóa ký dạng rõ, backend triển khai và báo cáo QA nội bộ; giữ bộ khôi phục khóa đã mã hóa. Xem README trong gói source để build và khôi phục.
 
 Bản 1.1.34 đã qua 36 kiểm tra khởi động/lifecycle có mục tiêu, 3.089 kiểm tra native tích hợp và 1.243 kiểm tra frontend. Máy chủ Booking có 294 kiểm tra của nhóm sửa và 30 kiểm tra peer độc lập; các nhóm được báo cáo riêng, không cộng thành số tình huống duy nhất. Đã quan sát mở Booking, Lucky, Album Drive, nén ảnh và giữ biểu mẫu chưa lưu trên ứng dụng thật; gói Universal cùng chữ ký feed/gói tải đã được xác minh. Các fixture dùng dữ liệu giả không thay thế kiểm thử mọi nhánh trên Google/MySQL thật; không khẳng định ứng dụng hết mọi lỗi hay đã rà soát thủ công toàn bộ mã thư viện bên thứ ba.
 
