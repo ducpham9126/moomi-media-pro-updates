@@ -1,13 +1,21 @@
 # Moomi Media Pro
 
-Phiên bản **1.1.44 · build 69**, 14/12/2026.
-[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.44).
+Phiên bản **1.1.48 · build 92**, 16/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.48).
 
-- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.44/Moomi_Media_Pro_v1.1.44_build69.zip)
-- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.44/Moomi_Media_Pro_1.1.44_build69_FULL_SOURCE.zip)
-- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.44/SHA256SUMS.txt)
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.48/Moomi_Media_Pro_v1.1.48_build92.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.48/Moomi_Media_Pro_1.1.48_build92_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.48/SHA256SUMS.txt)
 
-## Mới ở 1.1.44 · build 69
+## Mới ở 1.1.48 · build 92
+
+- Tích hợp Moomi Face thử nghiệm trong Album Drive: quét JPEG trên Mac, nhóm khuôn mặt và tạo gói moomi_face để album đọc từ Drive. Công cụ và model chuẩn bị tự động ở lần đầu sử dụng.
+- Hỗ trợ nhiều nguồn Drive, tránh quét trùng cùng Drive ID, bỏ qua RAW/video và dùng lại cache cho ảnh không đổi.
+- Khi gặp ảnh JPEG hỏng, app báo đúng tên và có nút Bỏ qua ảnh lỗi và tiếp tục. Kết quả tách rõ số ảnh đã quét và đã bỏ qua; ảnh gốc trên Drive được giữ nguyên. Nếu nội dung ảnh được thay đổi, lần quét sau sẽ kiểm tra lại.
+- Bảng quét có thể thu gọn, mở rộng và dừng; giữ tác vụ hoặc kết quả trên thẻ nhỏ. Máy không tự ngủ trong lúc xử lý, màn hình vẫn có thể tắt.
+- Giữ các phần Lịch nội bộ, Moomi Lucky, Tài liệu mật và công cụ xử lý file hiện có.
+
+## Lịch sử 1.1.44 · build 69
 
 - Thiết kế lại Xoá thông tin đồng bộ với Lọc danh sách, hỗ trợ kéo thả ảnh hoặc thư mục nguồn và thư mục lưu.
 - Giữ nguyên tên file ảnh và thư mục con; bỏ hậu tố “- sạch” và thư mục kết quả có mã ngẫu nhiên.
@@ -18,7 +26,7 @@ Phiên bản **1.1.44 · build 69**, 14/12/2026.
 
 ## Lịch sử 1.1.43 · build 67
 
-Nội dung dưới đây mô tả bản 1.1.43 khi phát hành; phiên bản hiện tại là 1.1.44/build 69.
+Nội dung dưới đây mô tả bản 1.1.43 khi phát hành; phiên bản hiện tại là 1.1.48/build 92.
 
 Phiên bản **1.1.43 · build 67**, 13/12/2026.
 [GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.43).
@@ -107,7 +115,7 @@ Bản 1.1.41 đã qua audit archive **927 kiểm tra tệp/hash/quyền/cấu tr
 
 Bản 1.1.40 đã qua audit archive **921 kiểm tra tệp/hash/quyền/cấu trúc, 0 lỗi**. Source công khai giải nén riêng chạy **Lucky 312/312**, **Album 143/143**, policy gói **69/69** và guard feed cũ **32/32** với phụ thuộc đã khóa, cài từ cache bằng `npm ci --offline`. Các nhóm có phạm vi riêng; kết quả chạy lại không cộng vào tổng thành tình huống mới.
 
-Gói source hiện tại gồm 65 tệp Swift, tài nguyên native, kiểm thử và công cụ build/phát hành với Sparkle 2.10.1. Bốn gateway AI dùng biến môi trường với mặc định công khai để trống. Gói công khai loại cấu hình Google runtime riêng, dữ liệu khách, phiên đăng nhập, khóa ký dạng rõ, backend triển khai và báo cáo QA nội bộ; giữ bộ khôi phục khóa đã mã hóa. Xem README trong gói source để build và khôi phục.
+Gói source hiện tại gồm 69 tệp Swift, tài nguyên native, kiểm thử và công cụ build/phát hành với Sparkle 2.10.1. Bốn gateway AI dùng biến môi trường với mặc định công khai để trống. Gói công khai loại cấu hình Google runtime riêng, dữ liệu khách, phiên đăng nhập, khóa ký dạng rõ, backend triển khai và báo cáo QA nội bộ; giữ bộ khôi phục khóa đã mã hóa. Xem README trong gói source để build và khôi phục.
 
 Bản 1.1.34 đã qua 36 kiểm tra khởi động/lifecycle có mục tiêu, 3.089 kiểm tra native tích hợp và 1.243 kiểm tra frontend. Máy chủ Booking có 294 kiểm tra của nhóm sửa và 30 kiểm tra peer độc lập; các nhóm được báo cáo riêng, không cộng thành số tình huống duy nhất. Đã quan sát mở Booking, Lucky, Album Drive, nén ảnh và giữ biểu mẫu chưa lưu trên ứng dụng thật; gói Universal cùng chữ ký feed/gói tải đã được xác minh. Các fixture dùng dữ liệu giả không thay thế kiểm thử mọi nhánh trên Google/MySQL thật; không khẳng định ứng dụng hết mọi lỗi hay đã rà soát thủ công toàn bộ mã thư viện bên thứ ba.
 
