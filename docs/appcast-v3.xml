@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.48 · build 92</title>
+      <sparkle:version>92</sparkle:version>
+      <sparkle:shortVersionString>1.1.48</sparkle:shortVersionString>
+      <pubDate>Wed, 16 Dec 2026 00:14:22 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.48 · build 92
+
+Tích hợp Moomi Face thử nghiệm trong Album Drive: quét JPEG trên Mac, nhóm khuôn mặt và tạo gói moomi_face để album đọc từ Drive. Công cụ và model chuẩn bị tự động ở lần đầu sử dụng.
+Hỗ trợ nhiều nguồn Drive, tránh quét trùng cùng Drive ID, bỏ qua RAW/video và dùng lại cache cho ảnh không đổi.
+Khi gặp ảnh JPEG hỏng, app báo đúng tên và có nút Bỏ qua ảnh lỗi và tiếp tục. Kết quả tách rõ số ảnh đã quét và đã bỏ qua; ảnh gốc trên Drive được giữ nguyên. Nếu nội dung ảnh được thay đổi, lần quét sau sẽ kiểm tra lại.
+Bảng quét có thể thu gọn, mở rộng và dừng; giữ tác vụ hoặc kết quả trên thẻ nhỏ. Máy không tự ngủ trong lúc xử lý, màn hình vẫn có thể tắt.
+Giữ các phần Lịch nội bộ, Moomi Lucky, Tài liệu mật và công cụ xử lý file hiện có.
+
+Universal cho Mac Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chưa Developer ID/notarize; khóa Sparkle và nguồn cập nhật v3 được giữ. Model buffalo_l hiện dùng cho nghiên cứu với xác nhận trong app. Khách xem kết quả trên web không cần cài app; quét trên Mac cần giữ app và máy chạy đến khi xong.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.48/Moomi_Media_Pro_v1.1.48_build92.zip" length="12854918" type="application/octet-stream" sparkle:version="92" sparkle:shortVersionString="1.1.48" sparkle:edSignature="bKMUD+RFLfJnqtIGReEhSAVLSoVfeMgPAswmD+ESf09TmXDk7jE4nAeYz0qTOFMapTb0UJTt8m5K0o2XihqWAA=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.44 · build 69</title>
       <sparkle:version>69</sparkle:version>
       <sparkle:shortVersionString>1.1.44</sparkle:shortVersionString>
@@ -141,6 +159,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: riemKo5qwBSf+FdjpUIurpHlPGuXt9KQw/AGvjZiSToLGMpyH80iitZEJH5IfcqHyNpR32APT/CYsZao/FBNBA==
-length: 11545
+edSignature: R6Tce4ASLi6kWXWWetp+q5ujMpldDZet/gZBBdXg9PXbjxP7Neu2Jzlg16xlgSnNmfw4KWmpPVZYx2khccHAAA==
+length: 13637
 -->
