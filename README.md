@@ -1,13 +1,17 @@
 # Moomi Media Pro
 
-Phiên bản **1.1.48 · build 92**, 16/12/2026.
-[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.48).
+Phiên bản **1.1.50 · build 94**, 16/12/2026.
+[GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.50).
 
-- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.48/Moomi_Media_Pro_v1.1.48_build92.zip)
-- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.48/Moomi_Media_Pro_1.1.48_build92_FULL_SOURCE.zip)
-- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.48/SHA256SUMS.txt)
+- [App Universal](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.50/Moomi_Media_Pro_v1.1.50_build94.zip)
+- [Source đầy đủ](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.50/Moomi_Media_Pro_1.1.50_build94_FULL_SOURCE.zip)
+- [SHA-256](https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.50/SHA256SUMS.txt)
 
-## Mới ở 1.1.48 · build 92
+## Mới ở 1.1.50 · build 94
+
+- Tăng tốc Moomi Face bằng CPU tối đa 8 luồng và CoreML trên Apple Silicon khi kiểm tra tương thích đạt; tự chuyển CPU khi lỗi. Mẫu thử nhanh khoảng 2,4 lần, không phải cam kết cho mọi máy hoặc toàn album.
+- Bỏ trần 32.000 lượt khuôn mặt, lưu vector xuống tệp và gom nhóm theo ngân sách bộ nhớ. Dùng lại cache cũ; lượt quét toàn bộ từ cache không mở mô hình AI.
+- Hiện riêng nhóm rõ/chưa rõ và lưu thời gian từng bước trên Mac quản trị. CoreML dùng thêm RAM và cache model dùng chung, không làm tăng gói Face trên website.
 
 - Tích hợp Moomi Face thử nghiệm trong Album Drive: quét JPEG trên Mac, nhóm khuôn mặt và tạo gói moomi_face để album đọc từ Drive. Công cụ và model chuẩn bị tự động ở lần đầu sử dụng.
 - Hỗ trợ nhiều nguồn Drive, tránh quét trùng cùng Drive ID, bỏ qua RAW/video và dùng lại cache cho ảnh không đổi.
@@ -26,7 +30,7 @@ Phiên bản **1.1.48 · build 92**, 16/12/2026.
 
 ## Lịch sử 1.1.43 · build 67
 
-Nội dung dưới đây mô tả bản 1.1.43 khi phát hành; phiên bản hiện tại là 1.1.48/build 92.
+Nội dung dưới đây mô tả bản 1.1.43 khi phát hành; phiên bản hiện tại là 1.1.50/build 94.
 
 Phiên bản **1.1.43 · build 67**, 13/12/2026.
 [GitHub Release](https://github.com/ducpham9126/moomi-media-pro-updates/releases/tag/v1.1.43).
