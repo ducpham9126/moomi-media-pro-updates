@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.50 · build 94</title>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>1.1.50</sparkle:shortVersionString>
+      <pubDate>Wed, 16 Dec 2026 12:35:51 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.50 · build 94
+
+Tăng tốc Moomi Face trên Mac: phát hiện mặt bằng CPU tối đa 8 luồng; Apple Silicon tự dùng CoreML cho nhận diện khi kiểm tra tương thích đạt. Nếu tăng tốc gặp lỗi, app xử lý lại cùng khuôn mặt bằng CPU và tiếp tục.
+Bỏ trần 32.000 lượt khuôn mặt. Vector được ghi xuống tệp riêng, gom nhóm theo khối có ngân sách bộ nhớ; giữ quy tắc không ghép hai người cùng xuất hiện trong một ảnh.
+Dùng lại cache ảnh không đổi. Lượt quét dùng toàn bộ cache không cần khởi động mô hình AI; không bắt buộc quét lại album đã hoàn tất.
+Kết quả hiển thị riêng nhóm rõ và nhóm chưa rõ, tránh nhầm số nhóm với số người đã xác minh. Lưu thời gian từng bước cùng số ảnh/mặt mới và dùng lại trên máy quản trị để theo dõi tốc độ.
+Giữ luồng nhiều nguồn Drive, nút Bỏ qua ảnh lỗi và tiếp tục, thu gọn/dừng và dữ liệu album hiện có.
+
+Mẫu thử cả giải mã/phát hiện/căn chỉnh/nhận diện nhanh khoảng 2,4 lần so với bản CPU 4 luồng trước đó; tốc độ thực tế phụ thuộc máy và ảnh. CoreML dùng thêm RAM và cache mô hình dùng chung trên Mac, không làm tăng gói Face trên website.
+Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chưa Developer ID/notarize; giữ nguyên khóa Sparkle và feed cập nhật v3. Model buffalo_l hiện dùng cho nghiên cứu với xác nhận trong app.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.50/Moomi_Media_Pro_v1.1.50_build94.zip" length="12865004" type="application/octet-stream" sparkle:version="94" sparkle:shortVersionString="1.1.50" sparkle:edSignature="0nxX4A1efx1m3RHt9PXa73B5zwEUWs4d4a7h5eBiaFR89a3zkf3rZXbQWFTh/3V0DuEpkq4pE/H5zsKpliJcDQ=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.48 · build 92</title>
       <sparkle:version>92</sparkle:version>
       <sparkle:shortVersionString>1.1.48</sparkle:shortVersionString>
@@ -159,6 +178,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: R6Tce4ASLi6kWXWWetp+q5ujMpldDZet/gZBBdXg9PXbjxP7Neu2Jzlg16xlgSnNmfw4KWmpPVZYx2khccHAAA==
-length: 13637
+edSignature: Ih6K68g9ok0yGpwP+NMwPa9Jras2Dy6xaoDA4oy1eOG6ZHZ+0uFlJOIHsXJQEihhUbSvjbK6SbrkIlW7sp+KCg==
+length: 15981
 -->
