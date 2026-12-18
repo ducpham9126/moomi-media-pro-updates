@@ -7,6 +7,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Cập nhật Moomi Media Pro</description>
     <language>vi</language>
     <item>
+      <title>Moomi Media Pro 1.1.51 · build 95</title>
+      <sparkle:version>95</sparkle:version>
+      <sparkle:shortVersionString>1.1.51</sparkle:shortVersionString>
+      <pubDate>Fri, 18 Dec 2026 15:49:20 +0700</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Moomi Media Pro 1.1.51 · build 95
+
+Sửa lỗi “Thông tin chuyển màu JPEG không hợp lệ” khi dùng Xoá thông tin trên ảnh JPEG có khối màu Adobe mở rộng. Công cụ xoá thông tin tác giả và phần mềm đồng thời giữ nguyên dữ liệu ảnh, màu sắc, hướng hiển thị và tên tệp.
+
+Universal cho Apple Silicon và Intel, macOS 13 trở lên.
+</description>
+      <enclosure url="https://github.com/ducpham9126/moomi-media-pro-updates/releases/download/v1.1.51/Moomi_Media_Pro_v1.1.51_build95.zip" length="12865002" type="application/octet-stream" sparkle:version="95" sparkle:shortVersionString="1.1.51" sparkle:edSignature="d8mCrdJg7B41v2Cv2qMFmciMLCxvlxO/IyYasaRmuKTdh3mXMYJgF6DYyJ+R9TaguXWnZOoGI0cNdKc00mgCCQ=="></enclosure>
+    </item>
+    <item>
       <title>Moomi Media Pro 1.1.50 · build 94</title>
       <sparkle:version>94</sparkle:version>
       <sparkle:shortVersionString>1.1.50</sparkle:shortVersionString>
@@ -178,6 +192,6 @@ Universal cho Apple Silicon và Intel, macOS 13 trở lên. App ký ad-hoc, chư
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ih6K68g9ok0yGpwP+NMwPa9Jras2Dy6xaoDA4oy1eOG6ZHZ+0uFlJOIHsXJQEihhUbSvjbK6SbrkIlW7sp+KCg==
-length: 15981
+edSignature: hSTd37HNJjDoW6w+ABZiGFP92Q24DUAKrUQy7xYFN+5oqYinSM2mm+wf4eOq+gnzSfqX1I28xF+dahz3LW4nBg==
+length: 17102
 -->
